@@ -186,15 +186,7 @@ The following areas should be verified before final submission:
 - Application analytics and progress reports.
 
 ## Author
+Your Name
 
-**Kornepati Varshitha**
-
-B.Tech – Computer Science and Engineering
-
-GitHub: https://github.com/Varshitha-567
-
-LinkedIn: https://www.linkedin.com/in/varshitha-kornepati-449111291/
-
----
-
-*ApplyTrack – Organize your applications. Track your progress. Stay career-ready.*
+## License
+Add the license you choose, if applicable.
