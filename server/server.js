@@ -16,14 +16,19 @@ const {
 const app = express();
 
 // 1. CORS configuration
-app.use(
-  cors({
-    origin: process.env.CLIENT_URL || "http://localhost:5173"
-  })
-);
-
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://applytrack-opal.vercel.app",
+];
 // 2. Body parser
 app.use(express.json());
+app.use(
+  cors({
+    origin: allowedOrigins,
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+  })
+);
 
 // 4. Authentication routes
 app.use("/api/auth", authRoutes);
