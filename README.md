@@ -1,124 +1,200 @@
 # ApplyTrack – Student Job Application Management System
 
-## Overview
-ApplyTrack is a MERN stack web application that helps students manage and track their job applications in one place.
+ApplyTrack is a MERN stack web application designed to help students organize and track their job applications in one place. It provides a centralized dashboard to manage application statuses, monitor interview progress, and maintain job-related information.
+
+## Live Demo
+
+- **Frontend:** https://applytrack-opal.vercel.app/
+- **Backend API:** https://applytrack-1-3xgv.onrender.com/
 
 ## Features
-- User registration and login
-- JWT-based authentication
-- Secure password hashing
-- Dashboard with application statistics
-- Create, view, update and delete job applications
-- Search and filter applications
-- User-specific application data
-- Responsive user interface
-- Input validation and error handling
+
+- User registration and login.
+- Password hashing and JWT-based authentication.
+- Protected routes and user-specific application data.
+- Dashboard with application statistics.
+- Create, view, update, and delete job applications.
+- Search applications by company or role.
+- Filter applications by status and job type.
+- Track Applied, Interview, Selected, and Rejected statuses.
+- Responsive user interface.
 
 ## Technology Stack
 
 **Frontend**
-- React
+- React.js
 - Vite
 - React Router
 - Axios
 - CSS
+- Lucide React
 
 **Backend**
 - Node.js
 - Express.js
 - MongoDB
 - Mongoose
-- JWT
-- bcrypt
+- JSON Web Tokens (JWT)
+- bcryptjs
+- express-validator
+
+**Deployment**
+- Vercel – Frontend
+- Render – Backend
+- MongoDB Atlas – Database
 
 ## Project Structure
+
 ```text
 ApplyTrack/
 ├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── hooks/
+│   │   ├── utils/
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   ├── .env
+│   └── package.json
+│
 ├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── .env
+│   ├── .env.example
+│   ├── server.js
+│   └── package.json
+│
 ├── .gitignore
 └── README.md
 ```
 
-## Installation and Setup
+## Installation and Local Setup
 
 ### 1. Clone the repository
+
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd ApplyTrack
+git clone https://github.com/Varshitha-567/applytrack.git
+cd applytrack-mern
 ```
 
 ### 2. Install backend dependencies
+
 ```bash
 cd server
 npm install
 ```
 
-### 3. Configure backend environment variables
+Create a `.env` file inside the `server` directory:
 
-Create `server/.env` using `server/.env.example` as a reference.
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secure_jwt_secret
+CLIENT_URL=http://localhost:5173
+NODE_ENV=development
+```
 
-Configure:
-- PORT
-- MONGODB_URI
-- JWT_SECRET
-- CLIENT_URL
-- NODE_ENV
+### 3. Start the backend
 
-### 4. Start backend
 ```bash
 npm run dev
 ```
 
-### 5. Install frontend dependencies
+Backend runs at `http://localhost:5000`.
+
+### 4. Install frontend dependencies
 
 Open another terminal:
+
 ```bash
 cd client
 npm install
 ```
 
-### 6. Configure frontend
+Create a `.env` file inside `client`:
 
-Create `client/.env`:
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
-### 7. Start frontend
+### 5. Start the frontend
+
 ```bash
 npm run dev
 ```
 
-Open `http://localhost:5173`.
+Frontend runs at `http://localhost:5173`.
 
 ## API Endpoints
 
 ### Authentication
+
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | /api/auth/register | Register user |
-| POST | /api/auth/login | Login |
-| GET | /api/auth/me | Get current user |
+| POST | `/api/auth/register` | Register a user |
+| POST | `/api/auth/login` | Authenticate a user |
+| GET | `/api/auth/me` | Get logged-in user |
 
 ### Applications
+
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | /api/applications | List applications |
-| POST | /api/applications | Create application |
-| GET | /api/applications/stats | Dashboard statistics |
-| GET | /api/applications/:id | Get application |
-| PUT | /api/applications/:id | Update application |
-| DELETE | /api/applications/:id | Delete application |
+| POST | `/api/applications` | Create application |
+| GET | `/api/applications` | Get user's applications |
+| GET | `/api/applications/stats` | Get dashboard statistics |
+| GET | `/api/applications/:id` | Get an application |
+| PUT | `/api/applications/:id` | Update application |
+| DELETE | `/api/applications/:id` | Delete application |
+
+Protected endpoints require a valid JWT bearer token.
 
 ## Security
-- Passwords are hashed using bcrypt.
-- Protected API endpoints use JWT authentication.
-- Application records are scoped to the authenticated user.
-- Environment secrets are excluded from Git.
+
+- Passwords are hashed before storage.
+- JWT authentication protects private endpoints.
+- Application records are associated with individual users.
+- Backend queries enforce user-specific data access.
+- Environment variables are used for sensitive configuration.
+- Environment files containing secrets must not be committed to GitHub.
 
 ## Testing
-Document the registration, authentication, CRUD, search, filtering, dashboard, validation and user-isolation tests that you actually performed.
+
+The following areas should be verified before final submission:
+
+- Registration and login.
+- Authentication and protected routes.
+- Application CRUD operations.
+- Search and filtering.
+- Dashboard statistics.
+- User data isolation.
+- Input validation and error handling.
+- Responsive frontend behavior.
+
+## Future Improvements
+
+- Email notifications for interview reminders.
+- Calendar integration.
+- Resume and document management.
+- Application analytics and progress reports.
 
 ## Author
-Kornepati Varshitha
+
+**Kornepati Varshitha**
+
+B.Tech – Computer Science and Engineering
+
+GitHub: https://github.com/Varshitha-567
+
+LinkedIn: https://www.linkedin.com/in/varshitha-kornepati-449111291/
+
+---
+
+*ApplyTrack – Organize your applications. Track your progress. Stay career-ready.*
