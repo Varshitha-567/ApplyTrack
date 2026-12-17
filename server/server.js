@@ -21,7 +21,7 @@ const allowedOrigins = [
   "https://applytrack-opal.vercel.app",
 ];
 // 2. Body parser
-app.use(express.json());
+
 app.use(
   cors({
     origin: allowedOrigins,
@@ -29,7 +29,7 @@ app.use(
     allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
-
+app.use(express.json());
 // 4. Authentication routes
 app.use("/api/auth", authRoutes);
 app.use("/api/applications", applicationRoutes);
