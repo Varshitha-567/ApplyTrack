@@ -122,6 +122,3 @@ Document the registration, authentication, CRUD, search, filtering, dashboard, v
 
 ## Author
 Kornepati Varshitha
-
-## License
-Add the license you choose, if applicable.
