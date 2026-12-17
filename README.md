@@ -121,7 +121,7 @@ Open `http://localhost:5173`.
 Document the registration, authentication, CRUD, search, filtering, dashboard, validation and user-isolation tests that you actually performed.
 
 ## Author
-Your Name
+Kornepati Varshitha
 
 ## License
 Add the license you choose, if applicable.
