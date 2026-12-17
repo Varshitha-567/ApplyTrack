@@ -7,6 +7,23 @@ ApplyTrack is a MERN stack web application designed to help students organize an
 - **Frontend:** https://applytrack-opal.vercel.app/
 - **Backend API:** https://applytrack-1-3xgv.onrender.com/
 
+## Application Screenshots
+
+### Login Page
+![ApplyTrack Login](screenshots/login.png)
+
+### Registration Page
+![ApplyTrack Registration](screenshots/register.png)
+
+### Dashboard
+![ApplyTrack Dashboard](screenshots/dashboard.png)
+
+### Applications Management
+![ApplyTrack Applications](screenshots/applications.png)
+
+### Add Application
+![Add Application](screenshots/add-application.png)
+
 ## Features
 
 - User registration and login.
@@ -72,6 +89,13 @@ ApplyTrack/
 │   ├── server.js
 │   └── package.json
 │
+├── screenshots/
+│   ├── login.png
+│   ├── register.png
+│   ├── dashboard.png
+│   ├── applications.png
+│   └── add-application.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -82,7 +106,7 @@ ApplyTrack/
 
 ```bash
 git clone https://github.com/Varshitha-567/applytrack.git
-cd applytrack-mern
+cd applytrack
 ```
 
 ### 2. Install backend dependencies
@@ -119,7 +143,7 @@ cd client
 npm install
 ```
 
-Create a `.env` file inside `client`:
+Create a `.env` file inside the `client` directory:
 
 ```env
 VITE_API_URL=http://localhost:5000/api
@@ -151,8 +175,8 @@ Frontend runs at `http://localhost:5173`.
 | GET | `/api/applications` | Get user's applications |
 | GET | `/api/applications/stats` | Get dashboard statistics |
 | GET | `/api/applications/:id` | Get an application |
-| PUT | `/api/applications/:id` | Update application |
-| DELETE | `/api/applications/:id` | Delete application |
+| PUT | `/api/applications/:id` | Update an application |
+| DELETE | `/api/applications/:id` | Delete an application |
 
 Protected endpoints require a valid JWT bearer token.
 
@@ -186,7 +210,11 @@ The following areas should be verified before final submission:
 - Application analytics and progress reports.
 
 ## Author
-Your Name
+
+**Kornepati Varshitha**
+
+- GitHub: https://github.com/Varshitha-567
 
 ## License
-Add the license you choose, if applicable.
+
+This project is developed for educational and portfolio purposes.
